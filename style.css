@@ -1,0 +1,370 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg-forest: #162621;
+  --bg-forest-card: #213730;
+  --bg-cream: #fcfbf7;
+  --bg-sand: #efeae1;
+  --accent-terracotta: #d96b43;
+  --accent-terracotta-dark: #b8532f;
+  --accent-sage: #52796f;
+  --text-light: #f8f6f0;
+  --text-light-muted: #d5ddd9;
+  --text-dark: #162621;
+  --text-body: #3d4f49;
+  --max-width: 1040px;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background-color: var(--bg-cream);
+  color: var(--text-dark);
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #f2cc8f;
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.site-header {
+  background-color: var(--bg-forest);
+  color: var(--text-light);
+  padding: 22px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.logo-dot {
+  color: var(--accent-terracotta);
+  margin: 0 2px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 28px;
+}
+
+.nav-links a {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-light-muted);
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: var(--text-light);
+}
+
+.hero {
+  background-color: var(--bg-forest);
+  color: var(--text-light);
+  padding: 72px 0 92px;
+}
+
+.hero-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 48px;
+}
+
+.hero-text {
+  flex: 1.1;
+}
+
+.hero-badge {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  color: #f2cc8f;
+  background-color: rgba(242, 204, 143, 0.12);
+  padding: 6px 14px;
+  border-radius: 999px;
+  margin-bottom: 16px;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  margin-bottom: 16px;
+}
+
+.hero-text p {
+  font-size: 1.125rem;
+  color: var(--text-light-muted);
+  margin-bottom: 28px;
+}
+
+.hero-media {
+  flex: 0.9;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-card {
+  width: 100%;
+  background-color: var(--bg-forest-card);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-svg {
+  width: 100%;
+  height: auto;
+}
+
+.btn {
+  display: inline-block;
+  font-size: 1rem;
+  font-weight: 700;
+  padding: 12px 28px;
+  border-radius: 8px;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.btn-primary {
+  background-color: var(--accent-terracotta);
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background-color: var(--accent-terracotta-dark);
+  transform: translateY(-1px);
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+}
+
+.btn-outline:hover {
+  background-color: rgba(255, 255, 255, 0.14);
+}
+
+.info-section {
+  padding: 72px 0 88px;
+  text-align: center;
+}
+
+.info-section h2 {
+  font-size: 2.25rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: 48px;
+}
+
+.cards-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 32px;
+}
+
+.card {
+  width: 210px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.card-box {
+  width: 140px;
+  height: 140px;
+  background-color: #ffffff;
+  border: 3px solid var(--accent-sage);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.card:hover .card-box {
+  transform: translateY(-4px);
+  border-color: var(--accent-terracotta);
+}
+
+.card-box svg {
+  width: 64px;
+  height: 64px;
+}
+
+.card p {
+  font-size: 0.975rem;
+  color: var(--text-body);
+}
+
+.quote-section {
+  background-color: var(--bg-sand);
+  padding: 88px 0;
+}
+
+.quote-inner {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.quote-text {
+  font-size: 2rem;
+  font-weight: 300;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--text-dark);
+  margin-bottom: 16px;
+}
+
+.quote-author {
+  font-size: 1.25rem;
+  font-weight: 800;
+  text-align: right;
+  color: var(--text-dark);
+}
+
+.cta-section {
+  padding: 84px 0;
+}
+
+.cta-banner {
+  background-color: var(--accent-terracotta);
+  color: #ffffff;
+  border-radius: 16px;
+  padding: 48px 56px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+
+.cta-text h2 {
+  font-size: 1.625rem;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.cta-text p {
+  font-size: 1.0625rem;
+  color: #fff3ee;
+}
+
+.cta-action {
+  flex-shrink: 0;
+}
+
+.site-footer {
+  background-color: var(--bg-forest);
+  color: var(--text-light-muted);
+  text-align: center;
+  padding: 36px 24px;
+  margin-top: auto;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 820px) {
+  .header-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero {
+    padding: 52px 0 68px;
+  }
+
+  .hero-inner {
+    flex-direction: column;
+    text-align: center;
+    gap: 36px;
+  }
+
+  .hero-text h1 {
+    font-size: 2.35rem;
+  }
+
+  .quote-text {
+    font-size: 1.5rem;
+  }
+
+  .quote-author {
+    font-size: 1.1rem;
+  }
+
+  .cta-banner {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+  }
+
+  .hero-text h1 {
+    font-size: 1.95rem;
+  }
+
+  .info-section h2 {
+    font-size: 1.75rem;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 280px;
+  }
+}
+
